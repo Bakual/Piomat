@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form><fields name="filter">
+  <field name="search" type="text" label="COM_PIOMAT_SEARCH" inputmode="search" hint="JSEARCH_FILTER"/>
+  <field name="category" type="sql" query="SELECT DISTINCT category AS v, category AS t FROM #__piomat_items WHERE category != '' ORDER BY category" key_field="v" value_field="t" onchange="this.form.submit();"><option value="">COM_PIOMAT_SELECT_CATEGORY</option></field>
+  <field name="published" type="list" onchange="this.form.submit();"><option value="">COM_PIOMAT_SELECT_ACTIVE</option><option value="1">COM_PIOMAT_ACTIVE</option><option value="0">COM_PIOMAT_INACTIVE</option></field>
+</fields><fields name="list">
+  <field name="fullordering" type="list" label="COM_PIOMAT_SORTING" default="a.name ASC" class="d-none"/>
+  <field name="limit" type="limitbox" label="COM_PIOMAT_LIMIT" default="20" onchange="this.form.submit();"/>
+</fields></form>

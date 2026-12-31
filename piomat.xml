@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" method="upgrade">
+  <name>com_piomat</name>
+  <version>0.8.0</version>
+  <description>COM_PIOMAT_XML_DESCRIPTION</description>
+  <namespace path="src">Piomat\Component\Piomat</namespace>
+  <install><sql><file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file></sql></install>
+  <uninstall><sql><file driver="mysql" charset="utf8">sql/uninstall.mysql.utf8.sql</file></sql></uninstall>
+  <files folder="site"><folder>forms</folder><folder>layouts</folder><folder>language</folder><folder>src</folder><folder>tmpl</folder></files>
+  <administration>
+    <menu>COM_PIOMAT</menu>
+    <submenu><menu link="option=com_piomat&amp;view=items">COM_PIOMAT_MENU_ITEMS</menu><menu link="option=com_piomat&amp;view=bookings">COM_PIOMAT_MENU_BOOKINGS</menu></submenu>
+    <files folder="admin"><folder>forms</folder><folder>language</folder><folder>services</folder><folder>sql</folder><folder>src</folder><folder>tmpl</folder><filename>config.xml</filename><filename>access.xml</filename></files>
+  </administration>
+</extension>

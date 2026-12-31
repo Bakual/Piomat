@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form><fields name="filter">
+  <field name="search" type="text" label="COM_PIOMAT_SEARCH" inputmode="search" hint="JSEARCH_FILTER"/>
+  <field name="status" type="list" onchange="this.form.submit();"><option value="">COM_PIOMAT_SELECT_STATUS</option><option value="angefragt">COM_PIOMAT_STATUS_0</option><option value="bestätigt">COM_PIOMAT_STATUS_1</option><option value="abgeholt">COM_PIOMAT_STATUS_2</option><option value="zurück">COM_PIOMAT_STATUS_3</option><option value="storniert">COM_PIOMAT_STATUS_4</option></field>
+</fields><fields name="list">
+  <field name="fullordering" type="list" label="COM_PIOMAT_SORTING" default="a.date_from DESC" class="d-none"/>
+  <field name="limit" type="limitbox" label="COM_PIOMAT_LIMIT" default="20" onchange="this.form.submit();"/>
+</fields></form>

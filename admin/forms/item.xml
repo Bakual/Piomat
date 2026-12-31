@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form><fieldset name="main">
+  <field name="id" type="hidden" label="ID" />
+  <field name="name" type="text" label="COM_PIOMAT_NAME" required="true"/>
+  <field name="category" type="text" label="COM_PIOMAT_CATEGORY" />
+  <field name="stock" type="number" label="COM_PIOMAT_STOCK" min="0" default="1"/>
+  <field name="price" type="number" label="COM_PIOMAT_PRICE_DAY" min="0" step="0.05" default="0"/>
+  <field name="published" type="radio" label="COM_PIOMAT_ACTIVE" layout="joomla.form.field.radio.switcher" default="1"><option value="0">JNO</option><option value="1">JYES</option></field>
+  <field name="image" type="media" label="COM_PIOMAT_IMAGE" />
+  <field name="description" type="textarea" label="COM_PIOMAT_DESCRIPTION" rows="6"/>
+</fieldset></form>

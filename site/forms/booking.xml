@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form><fieldset name="booking">
+  <field name="name" type="text" label="COM_PIOMAT_NAME_GROUP" required="true" maxlength="190"/>
+  <field name="email" type="email" label="COM_PIOMAT_EMAIL" validate="email" required="true"/>
+  <field name="phone" type="tel" label="COM_PIOMAT_PHONE" required="true" maxlength="50"/>
+  <field name="note" type="textarea" label="COM_PIOMAT_NOTE" rows="3"/>
+  <field name="captcha" type="captcha" label="COM_PIOMAT_CAPTCHA" validate="captcha"/>
+</fieldset></form>
